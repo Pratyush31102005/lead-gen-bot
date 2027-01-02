@@ -32264,5 +32264,44 @@
     "votesCount": 0,
     "topics": [],
     "scrapedAt": "2027-01-01T19:38:21.918Z"
+  },
+  {
+    "companyName": "meadow",
+    "description": "Discussion\n            |\n            Link",
+    "tagline": "Discussion\n            |\n            Link",
+    "xHandle": null,
+    "email": null,
+    "websiteUrl": "https://www.producthunt.com/products/meadow-4",
+    "phUrl": "https://www.producthunt.com/products/meadow-4",
+    "sourceUrl": "https://www.producthunt.com/products/meadow-4",
+    "votesCount": 0,
+    "topics": [],
+    "scrapedAt": "2027-01-02T05:33:11.818Z"
+  },
+  {
+    "companyName": "ZipTwig",
+    "description": "Discussion\n            |\n            Link",
+    "tagline": "Discussion\n            |\n            Link",
+    "xHandle": null,
+    "email": null,
+    "websiteUrl": "https://www.producthunt.com/products/ziptwig",
+    "phUrl": "https://www.producthunt.com/products/ziptwig",
+    "sourceUrl": "https://www.producthunt.com/products/ziptwig",
+    "votesCount": 0,
+    "topics": [],
+    "scrapedAt": "2027-01-02T05:33:13.320Z"
+  },
+  {
+    "companyName": "DevRevenue",
+    "description": "Discussion\n            |\n            Link",
+    "tagline": "Discussion\n            |\n            Link",
+    "xHandle": null,
+    "email": null,
+    "websiteUrl": "https://www.producthunt.com/products/devrevenue",
+    "phUrl": "https://www.producthunt.com/products/devrevenue",
+    "sourceUrl": "https://www.producthunt.com/products/devrevenue",
+    "votesCount": 0,
+    "topics": [],
+    "scrapedAt": "2027-01-02T05:33:14.822Z"
   }
 ]
